@@ -56,19 +56,3 @@ jobs:
     steps:
     - name: Publish the Lektor website to GH Pages
       uses: actions/deploy-pages@v4
-
-  notify-google:
-    name: 📝
-    needs:
-    - publish
-    runs-on: ubuntu-latest
-
-    steps:
-    - name: Wait 2 minutes for GitHub Pages to invalidate the cache
-      run: sleep 120
-    - name: Ping Google about the updated sitemap
-      run: >-
-        curl https://google.com/ping?sitemap=https://blog.yefymenko.pp.ua/sitemap.xml
-    - name: Ping Google about the updated RSS feed
-      run: >-
-        curl https://google.com/ping?sitemap=https://blog.yefymenko.pp.ua/feed.xml
