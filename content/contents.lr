@@ -1,3 +1,5 @@
 _model: blog
 ---
-title: TIL
+title: Today I Learned
+---
+intro: Short notes on things I picked up while working — mostly Python, tooling and everything around them.

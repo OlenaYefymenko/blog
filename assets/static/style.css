@@ -98,6 +98,12 @@ header nav ul li a svg {
     flex-shrink: 0;
 }
 
+/* the abbr carries the expansion as a tooltip, not as an underline */
+header nav ul li a abbr {
+    text-decoration: none;
+    cursor: inherit;
+}
+
 header nav ul li a:hover,
 header nav ul li.active a {
     color: var(--accent);
@@ -111,6 +117,28 @@ div.page {
     max-width: var(--max-width);
     margin: 52px auto;
     padding: 0 32px;
+}
+
+/* ── Section header ── */
+
+.section-header {
+    margin-bottom: 40px;
+}
+
+.section-header h1 {
+    margin: 0;
+    font-size: 1.9rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.section-intro {
+    margin-top: 8px;
+    color: var(--text-muted);
+}
+
+.section-intro p {
+    margin: 0;
 }
 
 /* ── Blog post list ── */
