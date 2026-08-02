@@ -236,6 +236,11 @@ div.page {
     color: var(--accent);
 }
 
+.see-all {
+    margin-top: 32px;
+    font-size: 0.95rem;
+}
+
 /* ── Footer ── */
 
 footer {

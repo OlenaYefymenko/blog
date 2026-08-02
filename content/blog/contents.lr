@@ -1,3 +1,5 @@
 _model: blog
 ---
-title: Blog
+title: All posts
+---
+intro: Everything I have written so far, newest first.

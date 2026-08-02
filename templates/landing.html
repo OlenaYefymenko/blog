@@ -1,0 +1,21 @@
+{% extends "layout.html" %}
+{% from "macros/blog.html" import render_blog_post %}
+{% block title %}{{ this.title }}{% endblock %}
+{% block body %}
+  {% set posts = site.query('/blog').filter(F._model == 'blog-post') %}
+
+  <header class="section-header">
+    <h1>{{ this.title }}</h1>
+    {% if this.intro %}
+    <div class="section-intro">{{ this.intro }}</div>
+    {% endif %}
+  </header>
+
+  {% for child in posts.limit(5) %}
+    {{ render_blog_post(child, from_index=true) }}
+  {% endfor %}
+
+  {% if posts.count() > 5 %}
+  <p class="see-all"><a href="{{ '/blog' | url }}">All posts</a></p>
+  {% endif %}
+{% endblock %}
