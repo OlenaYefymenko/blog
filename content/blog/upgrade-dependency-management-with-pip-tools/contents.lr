@@ -6,6 +6,8 @@ author: Olena Yefymenko
 ---
 twitter_handle: olena_yefymenko
 ---
+excerpt: Why dependency management shapes reproducibility, code sharing and deployment in Python — and how pip-tools helps.
+---
 body:
 
 Dependency management is one of the most important issues for every Software Engineer.
