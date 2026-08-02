@@ -9,8 +9,21 @@ on:
   pull_request:
 
 jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Check out src from Git
+      uses: actions/checkout@v6
+    - name: Lint the YAML sources
+      run: >-
+        yamllint
+        --strict
+        .
+
   build:
-    name: 👷
+    name: Build
     runs-on: ubuntu-latest
 
     steps:
