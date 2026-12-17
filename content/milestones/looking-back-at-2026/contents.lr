@@ -1,0 +1,45 @@
+title: Looking back at 2026
+---
+pub_date: 2026-12-17
+---
+author: Olena Yefymenko
+---
+twitter_handle: olena_yefymenko
+---
+excerpt: Spec-Driven Development, EuroPython reviews, a move into Data Engineering, open-source contributions and rethinking how I use AI.
+---
+body:
+
+This year I decided to sum up what was most interesting and useful in my professional life.
+
+## Using AI with a spec-first approach
+
+Early this year, my previous team and I started working with **Spec-Driven Development**, and in my view it's one of the most effective approaches. As an engineer, you write out the possible use cases, taking into account the business context and the architecture. It definitely helps with testing, too. This approach builds a deep understanding of the problem you're solving, and that's exactly what gets lost when we rely on AI. I'll most likely write a separate post about it.
+
+## Reviewing proposals for EuroPython 2026
+
+For the second year, I've volunteered to review talk proposals for one of the largest Python conferences. I really enjoy analysing market trends this way. It's important to understand what colleagues are working on and which problems the Python community is solving right now. After every review I write down some notes, sometimes with links to useful GitHub repos. I plan to keep doing this.
+
+## Expanding my stack
+
+In the summer, I received an offer from a company where I continued working as a backend engineer, but with a focus on **Data Engineering**. Looking at the market, I believe it's one of the most promising professions right now. I research the market from time to time, and I'd like to keep growing in this direction.
+
+## Rethinking how I use AI
+
+I recently came across an article about the phenomenon of *cognitive debt* in AI-assisted development. I notice it in my own work, and going forward I'll try to handle it, because these tools can both improve expertise and erode it. I also plan to expand on this topic here on my blog.
+
+## Open-source contributions
+
+This year I contributed to **coverage.py** and **cibuildwheel**. My change added support for a dedicated config file (`.coveragerc.toml` and `.cibuildwheel.toml`), which the tool picks up automatically. This makes it easier to share one configuration across many projects. I'm really glad I worked on contributions to projects that thousands of developers use, and that it significantly improves their work going forward.
+
+## Networking
+
+I didn't manage to attend any conferences this year, but I was lucky to join a team-building retreat with **FastCTO**. It was our third meeting. I always look forward to relaxing together, chatting about work and exchanging useful insights.
+
+Since the autumn, I've been attending the **Human-in-the-Loop Reading Club**, where we discuss various AI-related topics, including how LLMs actually work. The meetings are hosted by Iryna Kondrashchenko. Together with colleagues, we looked at how Anthropic does code review and why they moved from Git to a different tool. I plan to keep joining these meetings next year, and I recommend them to you too, colleagues. If you're interested, I'll share the link.
+
+----
+
+It was a hard year because of the tragic events in our country, but we keep hoping and working. Thank you to everyone who supports Ukraine. 💙💛
+
+Happy New Year and happy holidays! 🎄
