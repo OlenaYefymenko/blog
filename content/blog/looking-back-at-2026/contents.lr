@@ -1,0 +1,45 @@
+title: Looking back at 2026
+---
+pub_date: 2026-12-17
+---
+author: Olena Yefymenko
+---
+twitter_handle: olena_yefymenko
+---
+excerpt: Spec-Driven Development, EuroPython reviews, a move into Data Engineering, open-source contributions and rethinking how I use AI.
+---
+body:
+
+As the year wraps up, here's a look back at what was most interesting and valuable for me professionally.
+
+## A different way of working with AI
+
+Early this year, my team and I started practicing **Spec-Driven Development**, and it has proven to be one of the most effective approaches out there. The idea is simple: before writing code, the engineer writes out the possible use cases, keeping both the business context and the architecture in mind. It pays off in testing, too. Most importantly, it forces a real understanding of the problem being solved, and that's exactly what tends to get lost when we lean too heavily on AI. This topic probably deserves a separate post.
+
+## Reviewing proposals for EuroPython 2026
+
+For the second year in a row, I volunteered as a proposal reviewer for one of the largest Python conferences. It's a great way to see where things are heading: what people are building and which problems the Python community cares about most right now. Every review leaves me with a page of notes, sometimes with links to useful GitHub repos, and this is definitely something to continue.
+
+## Expanding my stack
+
+In the summer, I joined a company as a backend engineer with a focus on **Data Engineering**. Judging by the market, it's one of the most promising fields right now, and it's the direction I want to keep growing in.
+
+## Rethinking how I use AI
+
+A recent article about *cognitive debt* in AI-assisted development really resonated, as it's something I've noticed in my own work. These tools can sharpen expertise or slowly erode it, so the goal is to use them more intentionally. More on this soon here on the blog.
+
+## Open-source contributions
+
+This year brought contributions to **coverage.py** and **cibuildwheel**. In both projects, the change adds support for a dedicated config file (`.coveragerc.toml` and `.cibuildwheel.toml`). The tool picks the file up automatically and gives it priority over `pyproject.toml`, which makes it much easier to share one configuration across many projects. It feels great to have contributed to tools that thousands of developers rely on.
+
+## Community
+
+No conferences for me this year, but there was a team-building retreat with **FastCTO**. It was our third get-together, and it's always something to look forward to: a chance to unwind, talk shop and swap useful insights.
+
+Since the autumn, I've also been part of the **Human-in-the-Loop Reading Club**, hosted by Iryna Kondrashchenko. The discussions cover all kinds of AI topics, from how LLMs work under the hood to how Anthropic approaches code review and why they moved away from Git to a different tool. Planning to keep going next year, and highly recommended to anyone curious. Happy to share the link!
+
+----
+
+This has been a hard year for Ukraine, marked by tragic events, but we keep hoping and keep working. Thank you to everyone who stands with Ukraine. 💙💛
+
+Happy New Year and happy holidays! 🎄
