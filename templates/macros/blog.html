@@ -13,16 +13,6 @@
 {% else %}
 <div class="blog-post">
   <h2>{{ post.title }}</h2>
-  <p class="meta">
-    written by
-    {% if post.twitter_handle %}
-    <a href="https://twitter.com/{{ post.twitter_handle
-        }}">{{ post.author or post.twitter_handle }}</a>
-    {% else %}
-    {{ post.author }}
-    {% endif %}
-    on {{ post.pub_date }}
-  </p>
   {{ post.body }}
 </div>
 {% endif %}
